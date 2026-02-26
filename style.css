@@ -1,0 +1,19 @@
+body{
+    background-image: url(images/ugly\ face.webp) ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1{
+    font-size: 500%;
+    align-self: baseline;
+    background-color: blue;
+    color: red;
+}
+
+p{
+    align-content: flex-end;
+    background-color: deeppink;
+    color: black;
+    font-family: fantasy;
+    motion-rotation: auto;
+}
