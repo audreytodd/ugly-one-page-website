@@ -8,11 +8,14 @@ h1{
     align-self: baseline;
     background-color: blue;
     color: red;
+    background-blend-mode: exclusion;
+    text-align: center;
 }
 
 p{
     background-color: deeppink;
     color: black;
     font-family: fantasy;
-    motion-rotation: auto;
+    background-blend-mode: color-burn;
+    text-align: end;
 }
